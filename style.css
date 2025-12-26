@@ -1,0 +1,213 @@
+:root {
+  /* Backgrounds */
+  --bg-main: #0b0b0f;          /* main page background */
+  --bg-section: #121218;       /* section cards */
+  --bg-glass: rgba(255, 255, 255, 0.06);
+
+  /* Text */
+  --text-main: #f2f2f2;        /* primary text */
+  --text-muted: #b5b5b5;       /* paragraph text */
+  --text-accent: #ff3b3b;      /* Iron Man red */
+
+  /* Accent Colors */
+  --iron-red: #ff2e2e;
+  --iron-gold: #ffb703;
+  --arc-blue: #00e5ff;
+
+  /* Borders & Shadows */
+  --border-glow: rgba(255, 59, 59, 0.5);
+  --shadow-glow: 0 0 15px rgba(255, 59, 59, 1);
+
+  /* Fonts */
+  --font-main: "Arial", sans-serif;
+}
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: var(--font-main);  
+    scroll-behavior: smooth;
+    
+}
+a{
+    color: var(--iron-gold);
+    text-decoration: none;
+}
+#logo{
+    margin-left: 20px;
+    height: 50px;
+    width: auto;
+}
+#navbar
+{
+    display: flex;
+    backdrop-filter: blur(10px);
+    width: 100%;
+    min-width: 280px;
+    height: auto;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-glow);
+    user-select: none;
+    
+}
+
+.nav-ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    align-content:flex-end;
+    margin: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+.nav-ul li:hover,.nav-ul a:hover{
+    text-shadow: 0 0 2px hsl(0, 100%, 57%);
+    cursor: pointer;
+    transform: scale(1.05);
+    color: var(--iron-red);
+}
+#hero{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 0 20px;
+    color: var(--iron-gold);
+    text-shadow: var(--iron-red) 0 0 5px;
+}
+#hero p{
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    line-height: 2rem;
+}
+#suits h2{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 40px;
+    color: var(--iron-red);
+    text-shadow: var(--iron-red) 0 0 5px;
+    padding: 20px;
+}
+#suits {
+    padding-top: 180px;
+}
+.suit{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    background-color: var(--bg-section);
+    margin: 20px;
+    }
+.suit img{
+    width: 300px;   
+    max-width: 500px;
+    min-width: 80px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: var(--shadow-glow);
+}
+.suit-info{
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+.suit-info h2{
+    color: var(--iron-red);
+    font-size: 2rem;
+    text-shadow: var(--iron-red) 0 0 5px;
+
+}
+.suit-info p{
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    line-height: 1.8rem;
+}
+#tech{
+    padding: 50px 20px;
+    background-color: var(--bg-section);
+    margin: 20px;
+    padding-top: 200px;
+}
+#tech h2{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--iron-red);
+    text-shadow: var(--iron-red) 0 0 5px;
+}
+.tech-info,.tech-info h3, .tech-info p{
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    line-height: 2rem;
+}
+
+#contact{
+    padding: 50px 20px;
+    background-color: var(--bg-section);
+    margin: 20px;
+}
+#contact h2{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--iron-red);
+    text-shadow: var(--iron-red) 0 0 5px;
+}
+#contact p{
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: var(--text-muted);
+    line-height: 1.8rem;
+}
+.ph{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+.ph a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.2rem;
+    color: var(--iron-red);
+}
+.ph a:hover{
+    text-shadow: 0 0 2px hsl(0, 100%, 57%);
+    transform: scale(1.05); 
+}
+.ph img{
+    width: 30px;
+    height: auto;
+}
+
+
+footer{
+    text-align: center;
+    padding: 20px;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-glow);
+    margin-top: 40px;
+}
+
